@@ -114,7 +114,7 @@ Como usuario (Pro Curious o Chef) quiero publicar y gestionar eventos gastronóm
   * Cancelar el evento
 7. Si un evento es cancelado, debe mostrarse como “Cancelado”.
 
-### _<u>### _<u>Análisis INVEST:</u>_:</u>_
+### _<u>Análisis INVEST:</u>_
 **Independiente:** Esta historia solo se centra en la gestión de eventos gastronómicos y no depende de otras secciones.
 **Negociable:** Puede ajustarse si se permite inscripción sin registro.
 **Valiosa:** Genera conexión offline/online entre usuarios.
@@ -140,7 +140,7 @@ Como usuario quiero obtener distintivos y niveles de reputación según mi parti
 5. Los distintivos deben asignarse automáticamente cuando se cumplan condiciones específicas (ej. 10 publicaciones).
 6. Otros usuarios deben poder visualizar el nivel y distintivos del perfil público.
 
-### _<u>### _<u>Análisis INVEST:</u>_:</u>_
+### _<u>Análisis INVEST:</u>_
 **Independiente:** Puede implementarse después de discusiones o eventos.
 **Negociable:** Se pueden ajustar reglas de puntos.
 **Valiosa:** Incentiva participación de calidad.
